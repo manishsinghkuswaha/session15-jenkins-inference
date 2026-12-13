@@ -1,0 +1,3 @@
+# Bootstrap direct pins. Follow the README to freeze resolved dependencies.
+fastapi==0.165.2
+uvicorn==0.55.0

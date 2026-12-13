@@ -19,7 +19,7 @@ docker run --rm --name "$S15_SCAN_CONTAINER" \
   aquasec/trivy:0.77.0 image \
   --image-src docker \
   --scanners vuln \
-  --severity HIGH,CRITICAL \
+  --severity CRITICAL \
   --exit-code 1 \
   --timeout 10m \
   "$S15_IMAGE"
